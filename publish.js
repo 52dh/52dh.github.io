@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'rxafimsqb.cc',
 	'wdqgnlfkgbq.cc',
 	'xgrislwblz.cc',
-	'vauskuwf.cc',
 ];                                                                                                                  
 
 var JumpPage="https://gpdslbjd.cc";
